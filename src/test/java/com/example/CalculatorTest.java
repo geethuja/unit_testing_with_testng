@@ -9,7 +9,7 @@ public class CalculatorTest {
 
     @BeforeClass
     public void setUp() {
-        var  calc = new Calculator();
+        var calc = new Calculator();
     }
 
     @Test
